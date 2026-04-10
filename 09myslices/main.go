@@ -22,4 +22,5 @@ func main() {
 	courses = append(courses[:index], courses[index+1:]...)
 	fmt.Println("courses are ", courses)
 	
+	
 }
