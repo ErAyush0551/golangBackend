@@ -60,11 +60,6 @@ func main() {
 }
 	
 
-
-
-
-
-
 //controllers - file
 
 //serve home route
